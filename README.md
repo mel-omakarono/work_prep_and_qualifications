@@ -2,7 +2,7 @@
 # Work-related projects
 
 
-##Project 1: HR Attrition Dashboard (Power BI)
+## Project 1: HR Attrition Dashboard (Power BI)
 
 An interactive Power BI dashboard exploring employee attrition in the IBM HR Analytics Employee Attrition & Performance dataset (a fictional sample of 1,470 employees).
 
